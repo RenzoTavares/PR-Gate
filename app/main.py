@@ -42,3 +42,7 @@ def get_users(
 ):
     users = list(fake_db.values())
     return users[skip : skip + limit]
+
+@app.get("/secret")
+def secret_route():
+    return {"message": "I am a secret with no tests!"}
